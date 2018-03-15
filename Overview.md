@@ -1,5 +1,3 @@
-## Overview ##
-
 Let say we have next code:
 
 ```C
